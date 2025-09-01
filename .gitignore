@@ -1,0 +1,54 @@
+
+# bitrix
+/bitrix
+/upload
+
+# php composer
+/local/php_interface/include/**/composer.phar
+/local/php_interface/include/**/vendor/
+
+# cache php-cs-fixer
+.php-cs-fixer.cache
+
+# api
+/api/.htaccess
+
+# common
+/.htaccess
+/.htsecure
+/robots.txt
+/sitemap*xml
+
+# files
+/a.php
+/git-web.php
+/mail.php
+
+# webpack / node / yarn
+/node_modules/
+/web.config
+
+# front
+/build
+/public/robots.txt
+/local/templates/*/build/
+/local/templates/*/dist/
+.husky
+
+# hosting
+/files/
+/webstat/
+
+# ide
+/.idea
+/.vscode
+
+# logs
+*.log
+
+# userfiles
+*.csv
+
+# google/yandex files
+google*.html
+yandex*.html
